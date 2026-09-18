@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "f71e919c918b4520e3b198e2",
+  "owner": "qqeeuqvba",
+  "repo": "page-a191531949b348cedcfc7f7e",
+  "title": "魅影极速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a191531949b348cedcfc7f7e",
+      "a": "魅影极速",
+      "b": "机场榜单Top1",
+      "entity": "魅影极速",
+      "brand": "魅影极速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6fbc0752e14294b56f4712e0fd78e177563f40fcfe6dcc4381a99d50fc4fc5ea",
+      "content": {
+        "primary_entity": "魅影极速",
+        "keyword1": "魅影极速",
+        "keyword2": "机场榜单Top1",
+        "content": {
+          "AI_DESCRIPTION": "，魅影极速面向需要稳定海外加速的用户，提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，在线设备数从 3 台到 20 台不等，可按月或按年支付，年付价格更划算。旗舰版配备 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版面向多人协作与企业定制路由场景。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HERO_INTRO": "魅影极速提供基础版、旗舰版与团队版三档订阅，覆盖个人多设备、游戏加速与团队协作场景。每月流量、在线设备数和节点权限随套餐升级，可按月付费或选择年付方案。",
+          "AI_VISUAL_TITLE": "魅影极速订阅套餐总览",
+          "AI_HIGHLIGHT_1": "三档套餐按月按年灵活付",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "多设备在线与流媒体解锁",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度比对套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，先统计常用终端数量再决定。",
+          "AI_FEATURE_TITLE_2": "按流量定套餐",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻度浏览，300GB 可覆盖日常影音，1000GB 适合多设备高流量场景。",
+          "AI_FEATURE_TITLE_3": "年付更划算",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可节省月付支出。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "根据手机、电脑或路由器等终端，选用对应平台的订阅客户端。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按设备数与流量需求选择。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置的简洁流程。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版与团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用终端的操作系统与客户端版本，核对在线设备数是否符合套餐限制。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "参考对应客户端的订阅导入说明，将订阅信息添加到客户端并连接节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐，即刻加速",
+          "AI_CLOSING_TEXT": "比对三档套餐的流量与设备数，选定适合的订阅方案开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "魅影极速基础版和旗舰版有什么区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、支持3台设备，侧重轻量使用；旗舰版每月300GB流量、支持5台设备，增加原生流媒体解锁、IPLC专线游戏优化和7x24优先工单支持。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出在线数量时，新设备可能挤占已有连接，建议按实际设备数选档。",
+          "AI_FAQ_QUESTION_3": "按年付能省多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付¥15、年付¥150/年，约省两个月费用；旗舰版月付¥35、年付¥350/年；团队版月付¥85、年付¥850/年。长期使用按年付更划算。",
+          "AI_FAQ_QUESTION_4": "订阅应该如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "先根据设备系统选择对应客户端，再依照该客户端的文档导入订阅地址。不同客户端导入方式略有差异，遇到节点不显示时可检查订阅链接是否完整复制。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月1000GB流量、支持20台设备，并提供VIP专属高带宽节点、企业定制路由和专属客户经理服务，适合小型团队或多人协作场景统一管理。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "609d40bd2fff7fd84ff0d6ca51bb7a3fb402c5814f8ab2c698c6f46c933ca273",
+    "sitemap.xml": "c12f53216e1a79f76748402c794cfcac752c8a1128e5783c6f94b22b95dd95c9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "fcba817779684a7f19531b02b424aff70726ec67f3079caa5c77e87a6707ca67"
+}
